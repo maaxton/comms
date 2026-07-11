@@ -1,0 +1,17 @@
+{
+  "name": "comms",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Notification hub + inbox + coalescing + channel providers.",
+  "author": "Waiveo",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "nodemailer": "^7.0.10"
+  },
+  "waiveo": {
+    "displayName": "Notifications",
+    "category": "System",
+    "recommended": true,
+    "description": "Notification hub + inbox + coalescing + channel providers."
+  }
+}
